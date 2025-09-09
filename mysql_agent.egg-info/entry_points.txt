@@ -1,3 +1,0 @@
-[console_scripts]
-mysql-agent-api = src.interfaces.fastapi_app:run_server
-mysql-agent-web = src.interfaces.streamlit_app:main
