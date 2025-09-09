@@ -1,0 +1,36 @@
+# Core LangChain dependencies
+langchain
+langchain-community
+langchain-core
+langgraph
+
+# Database connectivity
+pymysql
+sqlalchemy
+cryptography
+
+# LLM integration
+google-generativeai
+langchain-google-genai
+
+# Web interfaces
+streamlit
+fastapi
+uvicorn
+pydantic
+
+# Utilities
+python-dotenv
+pyyaml
+pandas
+numpy
+
+# Development and testing
+pytest
+pytest-asyncio
+black
+flake8
+mypy
+
+# Logging and monitoring
+structlog
