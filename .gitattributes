@@ -1,0 +1,733 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Python files
+*.py text eol=lf
+*.pyx text eol=lf
+*.pyi text eol=lf
+
+# Configuration files
+*.ini text eol=lf
+*.cfg text eol=lf
+*.conf text eol=lf
+*.toml text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.json text eol=lf
+
+# Documentation
+*.md text eol=lf
+*.rst text eol=lf
+*.txt text eol=lf
+
+# Shell scripts
+*.sh text eol=lf
+*.bash text eol=lf
+
+# Docker files
+Dockerfile text eol=lf
+docker-compose*.yml text eol=lf
+*.dockerfile text eol=lf
+
+# Git files
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# Environment files
+.env* text eol=lf
+
+# SQL files
+*.sql text eol=lf
+
+# Log files (if tracked)
+*.log text eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+*.zip binary
+*.tar binary
+*.gz binary
+*.exe binary
+*.dll binary
+*.so binary
+*.dylib binary
+
+# Large files (use Git LFS if needed)
+*.mp4 filter=lfs diff=lfs merge=lfs -text
+*.avi filter=lfs diff=lfs merge=lfs -text
+*.mov filter=lfs diff=lfs merge=lfs -text
+*.mp3 filter=lfs diff=lfs merge=lfs -text
+*.wav filter=lfs diff=lfs merge=lfs -text
+*.flac filter=lfs diff=lfs merge=lfs -text
+
+# Database files
+*.db binary
+*.sqlite binary
+*.sqlite3 binary
+
+# Model files
+*.model binary
+*.pkl binary
+*.pickle binary
+*.h5 binary
+*.hdf5 binary
+
+# Archive files
+*.zip binary
+*.tar binary
+*.tar.gz binary
+*.rar binary
+*.7z binary
+
+# Executable files
+*.exe binary
+*.app binary
+*.dmg binary
+*.pkg binary
+*.deb binary
+*.rpm binary
+
+# Certificate files
+*.pem text eol=lf
+*.key text eol=lf
+*.crt text eol=lf
+*.cert text eol=lf
+*.p12 binary
+*.pfx binary
+
+# IDE files
+*.sublime-project text eol=lf
+*.sublime-workspace text eol=lf
+*.code-workspace text eol=lf
+
+# Jupyter notebooks
+*.ipynb text eol=lf
+
+# Requirements files
+requirements*.txt text eol=lf
+Pipfile text eol=lf
+poetry.lock text eol=lf
+
+# CI/CD files
+.github/workflows/*.yml text eol=lf
+.gitlab-ci.yml text eol=lf
+.travis.yml text eol=lf
+.circleci/config.yml text eol=lf
+
+# Kubernetes files
+*.yaml text eol=lf
+*.yml text eol=lf
+
+# Terraform files
+*.tf text eol=lf
+*.tfvars text eol=lf
+
+# Ansible files
+*.ansible text eol=lf
+playbook*.yml text eol=lf
+
+# Markdown files
+*.md text eol=lf
+
+# Text files
+*.txt text eol=lf
+*.log text eol=lf
+
+# CSV files
+*.csv text eol=lf
+
+# XML files
+*.xml text eol=lf
+
+# HTML files
+*.html text eol=lf
+
+# CSS files
+*.css text eol=lf
+
+# JavaScript files
+*.js text eol=lf
+*.jsx text eol=lf
+
+# TypeScript files
+*.ts text eol=lf
+*.tsx text eol=lf
+
+# Vue files
+*.vue text eol=lf
+
+# React files
+*.jsx text eol=lf
+*.tsx text eol=lf
+
+# Angular files
+*.component.ts text eol=lf
+*.service.ts text eol=lf
+*.module.ts text eol=lf
+
+# Svelte files
+*.svelte text eol=lf
+
+# Go files
+*.go text eol=lf
+
+# Rust files
+*.rs text eol=lf
+
+# C/C++ files
+*.c text eol=lf
+*.cpp text eol=lf
+*.cc text eol=lf
+*.cxx text eol=lf
+*.h text eol=lf
+*.hpp text eol=lf
+
+# Java files
+*.java text eol=lf
+
+# Scala files
+*.scala text eol=lf
+
+# Kotlin files
+*.kt text eol=lf
+
+# Swift files
+*.swift text eol=lf
+
+# Objective-C files
+*.m text eol=lf
+*.mm text eol=lf
+
+# C# files
+*.cs text eol=lf
+
+# F# files
+*.fs text eol=lf
+
+# VB.NET files
+*.vb text eol=lf
+
+# PHP files
+*.php text eol=lf
+
+# Ruby files
+*.rb text eol=lf
+
+# Perl files
+*.pl text eol=lf
+*.pm text eol=lf
+
+# R files
+*.r text eol=lf
+*.R text eol=lf
+
+# MATLAB files
+*.m text eol=lf
+
+# Julia files
+*.jl text eol=lf
+
+# Lua files
+*.lua text eol=lf
+
+# Shell scripts
+*.sh text eol=lf
+*.bash text eol=lf
+*.zsh text eol=lf
+*.fish text eol=lf
+
+# PowerShell scripts
+*.ps1 text eol=crlf
+*.psm1 text eol=crlf
+*.psd1 text eol=crlf
+
+# Batch files
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# VBScript files
+*.vbs text eol=crlf
+
+# JScript files
+*.js text eol=lf
+
+# WSH files
+*.wsf text eol=crlf
+*.wsc text eol=crlf
+
+# SQL files
+*.sql text eol=lf
+
+# PL/SQL files
+*.pls text eol=lf
+*.plb text eol=lf
+
+# T-SQL files
+*.sql text eol=lf
+
+# MySQL files
+*.sql text eol=lf
+
+# PostgreSQL files
+*.sql text eol=lf
+
+# SQLite files
+*.sql text eol=lf
+
+# Oracle files
+*.sql text eol=lf
+
+# DB2 files
+*.sql text eol=lf
+
+# Informix files
+*.sql text eol=lf
+
+# Sybase files
+*.sql text eol=lf
+
+# Teradata files
+*.sql text eol=lf
+
+# Snowflake files
+*.sql text eol=lf
+
+# BigQuery files
+*.sql text eol=lf
+
+# Redshift files
+*.sql text eol=lf
+
+# Athena files
+*.sql text eol=lf
+
+# Hive files
+*.hql text eol=lf
+*.q text eol=lf
+
+# Pig files
+*.pig text eol=lf
+
+# Spark files
+*.scala text eol=lf
+*.py text eol=lf
+*.r text eol=lf
+*.sql text eol=lf
+
+# Flink files
+*.scala text eol=lf
+*.java text eol=lf
+
+# Kafka files
+*.properties text eol=lf
+
+# Elasticsearch files
+*.json text eol=lf
+
+# MongoDB files
+*.js text eol=lf
+
+# Redis files
+*.conf text eol=lf
+
+# Memcached files
+*.conf text eol=lf
+
+# Nginx files
+*.conf text eol=lf
+
+# Apache files
+*.conf text eol=lf
+*.htaccess text eol=lf
+
+# Docker files
+Dockerfile text eol=lf
+docker-compose*.yml text eol=lf
+*.dockerfile text eol=lf
+
+# Kubernetes files
+*.yaml text eol=lf
+*.yml text eol=lf
+
+# Helm files
+Chart.yaml text eol=lf
+values*.yaml text eol=lf
+values*.yml text eol=lf
+
+# Terraform files
+*.tf text eol=lf
+*.tfvars text eol=lf
+
+# Ansible files
+*.ansible text eol=lf
+playbook*.yml text eol=lf
+inventory text eol=lf
+
+# Vagrant files
+Vagrantfile text eol=lf
+
+# Packer files
+*.pkr.hcl text eol=lf
+*.pkr.json text eol=lf
+
+# Consul files
+*.hcl text eol=lf
+
+# Vault files
+*.hcl text eol=lf
+
+# Nomad files
+*.hcl text eol=lf
+
+# Prometheus files
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# Grafana files
+*.json text eol=lf
+
+# InfluxDB files
+*.conf text eol=lf
+
+# Telegraf files
+*.conf text eol=lf
+
+# Logstash files
+*.conf text eol=lf
+
+# Kibana files
+*.json text eol=lf
+
+# Elasticsearch files
+*.json text eol=lf
+
+# Beats files
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# Fluentd files
+*.conf text eol=lf
+
+# Fluent Bit files
+*.conf text eol=lf
+
+# Vector files
+*.toml text eol=lf
+
+# OpenTelemetry files
+*.yaml text eol=lf
+*.yml text eol=lf
+
+# Jaeger files
+*.yaml text eol=lf
+*.yml text eol=lf
+
+# Zipkin files
+*.yaml text eol=lf
+*.yml text eol=lf
+
+# Istio files
+*.yaml text eol=lf
+*.yml text eol=lf
+
+# Envoy files
+*.yaml text eol=lf
+*.yml text eol=lf
+
+# Linkerd files
+*.yaml text eol=lf
+*.yml text eol=lf
+
+# Consul Connect files
+*.hcl text eol=lf
+
+# Traefik files
+*.toml text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+
+# Nginx Ingress files
+*.yaml text eol=lf
+*.yml text eol=lf
+
+# HAProxy files
+*.cfg text eol=lf
+
+# Keepalived files
+*.conf text eol=lf
+
+# Corosync files
+*.conf text eol=lf
+
+# Pacemaker files
+*.cib text eol=lf
+
+# DRBD files
+*.res text eol=lf
+
+# GlusterFS files
+*.vol text eol=lf
+
+# Ceph files
+*.conf text eol=lf
+
+# MinIO files
+*.json text eol=lf
+
+# S3 files
+*.json text eol=lf
+
+# Azure files
+*.json text eol=lf
+
+# AWS files
+*.json text eol=lf
+
+# GCP files
+*.json text eol=lf
+
+# OpenStack files
+*.yaml text eol=lf
+*.yml text eol=lf
+
+# VMware files
+*.yaml text eol=lf
+*.yml text eol=lf
+
+# Hyper-V files
+*.ps1 text eol=crlf
+
+# VirtualBox files
+*.vbox text eol=lf
+
+# QEMU files
+*.xml text eol=lf
+
+# KVM files
+*.xml text eol=lf
+
+# Xen files
+*.cfg text eol=lf
+
+# LXC files
+*.conf text eol=lf
+
+# LXD files
+*.yaml text eol=lf
+*.yml text eol=lf
+
+# Docker Swarm files
+*.yaml text eol=lf
+*.yml text eol=lf
+
+# Mesos files
+*.yaml text eol=lf
+*.yml text eol=lf
+
+# Marathon files
+*.json text eol=lf
+
+# Chronos files
+*.json text eol=lf
+
+# Aurora files
+*.json text eol=lf
+
+# DC/OS files
+*.yaml text eol=lf
+*.yml text eol=lf
+
+# Nomad files
+*.hcl text eol=lf
+
+# Consul files
+*.hcl text eol=lf
+
+# Vault files
+*.hcl text eol=lf
+
+# Terraform files
+*.tf text eol=lf
+*.tfvars text eol=lf
+
+# Ansible files
+*.ansible text eol=lf
+playbook*.yml text eol=lf
+inventory text eol=lf
+
+# Chef files
+*.rb text eol=lf
+
+# Puppet files
+*.pp text eol=lf
+
+# Salt files
+*.sls text eol=lf
+
+# CFEngine files
+*.cf text eol=lf
+
+# Systemd files
+*.service text eol=lf
+*.timer text eol=lf
+*.target text eol=lf
+*.mount text eol=lf
+*.automount text eol=lf
+*.swap text eol=lf
+*.socket text eol=lf
+*.path text eol=lf
+*.slice text eol=lf
+*.scope text eol=lf
+
+# Upstart files
+*.conf text eol=lf
+
+# SysV init files
+*.conf text eol=lf
+
+# OpenRC files
+*.conf text eol=lf
+
+# runit files
+*.conf text eol=lf
+
+# s6 files
+*.conf text eol=lf
+
+# supervisord files
+*.conf text eol=lf
+*.ini text eol=lf
+
+# monit files
+*.conf text eol=lf
+
+# god files
+*.rb text eol=lf
+
+# foreman files
+Procfile text eol=lf
+
+# PM2 files
+ecosystem.config.js text eol=lf
+ecosystem.config.json text eol=lf
+
+# nodemon files
+nodemon.json text eol=lf
+
+# forever files
+*.json text eol=lf
+
+# pm2 files
+ecosystem.config.js text eol=lf
+ecosystem.config.json text eol=lf
+
+# grunt files
+Gruntfile.js text eol=lf
+Gruntfile.coffee text eol=lf
+
+# gulp files
+gulpfile.js text eol=lf
+gulpfile.coffee text eol=lf
+gulpfile.babel.js text eol=lf
+
+# webpack files
+webpack.config.js text eol=lf
+webpack.config.coffee text eol=lf
+webpack.config.babel.js text eol=lf
+
+# rollup files
+rollup.config.js text eol=lf
+rollup.config.coffee text eol=lf
+rollup.config.babel.js text eol=lf
+
+# parcel files
+.parcelrc text eol=lf
+
+# vite files
+vite.config.js text eol=lf
+vite.config.ts text eol=lf
+
+# esbuild files
+esbuild.config.js text eol=lf
+esbuild.config.ts text eol=lf
+
+# swc files
+.swcrc text eol=lf
+
+# babel files
+.babelrc text eol=lf
+babel.config.js text eol=lf
+babel.config.json text eol=lf
+
+# typescript files
+tsconfig.json text eol=lf
+tsconfig.*.json text eol=lf
+
+# eslint files
+.eslintrc text eol=lf
+.eslintrc.js text eol=lf
+.eslintrc.json text eol=lf
+.eslintrc.yaml text eol=lf
+.eslintrc.yml text eol=lf
+
+# prettier files
+.prettierrc text eol=lf
+.prettierrc.js text eol=lf
+.prettierrc.json text eol=lf
+.prettierrc.yaml text eol=lf
+.prettierrc.yml text eol=lf
+
+# stylelint files
+.stylelintrc text eol=lf
+.stylelintrc.js text eol=lf
+.stylelintrc.json text eol=lf
+.stylelintrc.yaml text eol=lf
+.stylelintrc.yml text eol=lf
+
+# postcss files
+postcss.config.js text eol=lf
+postcss.config.json text eol=lf
+
+# tailwind files
+tailwind.config.js text eol=lf
+tailwind.config.ts text eol=lf
+
+# sass files
+*.sass text eol=lf
+*.scss text eol=lf
+
+# less files
+*.less text eol=lf
+
+# stylus files
+*.styl text eol=lf
+
+# stylus files
+*.stylus text eol=lf
+
+# sass files
+*.sass text eol=lf
+*.scss text eol=lf
+
+# less files
+*.less text eol=lf
+
+# stylus files
+*.styl text eol=lf
+*.stylus text eol=lf
+
+# sass files
+*.sass text eol=lf
+*.scss text eol=lf
+
+# less files
+*.less text eol=lf
+
+# stylus files
+*.styl text eol=lf
+*.stylus text eol=lf
